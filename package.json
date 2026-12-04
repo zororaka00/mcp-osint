@@ -1,0 +1,83 @@
+{
+  "name": "mcp-osint",
+  "version": "1.0.0",
+  "mcpName": "io.github.zororaka00/mcp-osint",
+  "description": "Zero-API-key passive OSINT TypeScript library and stdio MCP server for domain registration (RDAP/WHOIS), DNS/email security, Certificate Transparency, TLS/HTTP profiling, IP/ASN intel, email/username checks, and entity pivoting.",
+  "main": "dist/library.js",
+  "types": "dist/library.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/library.d.ts",
+      "require": "./dist/library.js",
+      "default": "./dist/library.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "mcp-osint": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "SECURITY.md",
+    "server.json"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zororaka00/mcp-osint.git"
+  },
+  "homepage": "https://github.com/zororaka00/mcp-osint#readme",
+  "bugs": {
+    "url": "https://github.com/zororaka00/mcp-osint/issues"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src",
+    "format": "prettier --write \"src/**/*.ts\" \"tests/**/*.js\"",
+    "format:check": "prettier --check \"src/**/*.ts\" \"tests/**/*.js\"",
+    "pretest": "npm run build",
+    "test": "node --test tests/unit.test.js tests/mcp.test.js",
+    "start": "node dist/index.js",
+    "prepack": "npm run build",
+    "prepublishOnly": "npm run lint && npm test"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "osint",
+    "rdap",
+    "whois",
+    "dns",
+    "spf",
+    "dmarc",
+    "certificate-transparency",
+    "asn",
+    "security",
+    "recon",
+    "passive-osint",
+    "zero-api-key",
+    "stdio"
+  ],
+  "author": "Raka Widhi Antoro",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.17"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "undici": "^6.29.2",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "@types/node": "^22.15.3",
+    "eslint": "^9.39.5",
+    "eslint-config-prettier": "^10.1.8",
+    "prettier": "^3.10.1",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.73.0"
+  }
+}
