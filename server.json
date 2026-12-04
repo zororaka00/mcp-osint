@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.zororaka00/mcp-osint",
   "title": "MCP OSINT (Zero-API-Key Passive Recon)",
-  "description": "Free zero-API-key passive OSINT MCP server for RDAP/WHOIS domain lookup, DNS/SPF/DMARC analysis, Certificate Transparency, TLS/HTTP profiling, IP/ASN intel, email/username checks, and entity pivoting.",
-  "version": "1.0.0",
+  "description": "Free OSINT server for domains, DNS, certificates, IPs, email and public profiles.",
+  "version": "1.0.1",
   "websiteUrl": "https://github.com/zororaka00/mcp-osint#readme",
   "repository": {
     "url": "https://github.com/zororaka00/mcp-osint",
@@ -13,7 +13,7 @@
     {
       "registryType": "npm",
       "identifier": "mcp-osint",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "transport": {
         "type": "stdio"
       },

@@ -1,6 +1,6 @@
 {
   "name": "mcp-osint",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "mcpName": "io.github.zororaka00/mcp-osint",
   "description": "Zero-API-key passive OSINT TypeScript library and stdio MCP server for domain registration (RDAP/WHOIS), DNS/email security, Certificate Transparency, TLS/HTTP profiling, IP/ASN intel, email/username checks, and entity pivoting.",
   "main": "dist/library.js",
